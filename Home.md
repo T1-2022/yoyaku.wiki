@@ -8,3 +8,7 @@
 * 参加者
 * 決定事項
 * 配布資料について
+
+## プロダクトバックログ
+
+[プロダクトバックログ doc](https://docs.google.com/document/d/1fosEQjLKCX0LiVTwJg5wM1yLsZ_RAVWv/edit)
