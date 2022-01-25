@@ -18,7 +18,7 @@
 ### 議事録一覧 
 
 <details>
-<summary>一覧</summary>
+<summary>スプリント1</summary>
 
 * [[チーム開発共有ツール]]
 
@@ -51,6 +51,10 @@
 * [[デザインチーム会議20220124]]
 
 * [[スプリント１　成果物に関する会議]]
+</details>
+
+<details>
+<summary>スプリント2</summary>
 </details>
 
 ## Flaskについて
