@@ -52,8 +52,10 @@ Flask-loginを使って、比較的簡単にログイン機能を実装できる
 [参考](https://www.digitalocean.com/community/tutorials/how-to-add-authentication-to-your-app-with-flask-login-ja)
 
 ## Flaskの拡張機能
-上述のFlask-loginは拡張機能といい、通常のFlaskにはついていない機能を作りたいときに拡張としていれるものである。
-Flask-login以外にも種類があり、入れることで様々な機能が実装できるが、入れすぎると動作が重くなるので注意。
+上述のFlask-loginは拡張機能といい、通常のFlaskにはついていない機能を作りたいときに拡張としていれるものである.
+
+Flask-login以外にも種類があり、入れることで様々な機能が実装できるが、入れすぎると動作が重くなるので注意.
+
 [参考](https://guild-f.com/2021/07/15/flask%E3%81%AE%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E6%A9%9F%E8%83%BD%E3%81%A7%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E6%A9%9F%E8%83%BD%E5%AE%9F%E8%A3%85%E3%81%99%E3%82%8B%E3%81%A8%E3%81%8D/)
 ## 本番環境にデプロイ
 ローカルではFlaskだけで動くが、本番環境（用意させるサーバー）では色々設定が必要となってくる．
