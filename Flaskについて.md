@@ -52,4 +52,6 @@ Flask-loginを使って、比較的簡単にログイン機能を実装できる
 ## 本番環境にデプロイ
 ローカルではFlaskだけで動くが、本番環境（用意させるサーバー）では色々設定が必要となってくる．
 
+[参考](https://msiz07-flask-docs-ja.readthedocs.io/ja/latest/tutorial/deploy.html)
+
 [参考](https://serip39.hatenablog.com/entry/2020/07/06/070000)
