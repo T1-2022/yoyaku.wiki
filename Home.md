@@ -61,6 +61,9 @@
 
 <details>
 <summary>スプリント2</summary>
+
+*[[スプリングプランニング2]]
+
 </details>
 
 ## Flaskについて
