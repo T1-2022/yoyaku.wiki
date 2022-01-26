@@ -15,6 +15,8 @@
 ### フォルダ構成
 Flask側である程度のフォルダ構成が決まっている．
 
+[参考](https://ai-can-fly.hateblo.jp/entry/flask-directory-structure)
+
 [参考](https://blog.hashihei.com/2020/03/22/gae%E3%81%A7flask%E3%81%AE%E5%9F%BA%E6%9C%AC%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E6%A7%8B%E6%88%90%E3%81%A8%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%81%AE%E6%B4%BB%E7%94%A8/)
 
 [参考](https://msiz07-flask-docs-ja.readthedocs.io/ja/latest/tutorial/layout.html)
