@@ -10,6 +10,8 @@
 ### 基本の使い方
 [最低限の情報まとめ](https://qiita.com/zaburo/items/5091041a5afb2a7dffc8)
 
+[AnacondaでFlaskを導入](https://yukituna.com/812/)
+
 ### フォルダ構成
 Flask側である程度のフォルダ構成が決まっている．
 
