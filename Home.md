@@ -68,6 +68,8 @@
 
 * [[デイリースクラム week2 day1]]
 
+* [[デイリースクラム week2 day2]]
+
 </details>
 
 ## Flaskについて
