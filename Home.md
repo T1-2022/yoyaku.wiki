@@ -83,6 +83,7 @@
 
 <details>
 <summary>スプリント3</summary>
+
 * [[スプリントプランニング3]]
 </details>
 
