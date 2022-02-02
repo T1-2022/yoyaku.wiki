@@ -85,8 +85,9 @@
 <summary>スプリント3</summary>
 
 * [[スプリントプランニング3]]
-</details>
 
+* [[サイトデザインの決定会議]]
+</details>
 
 ## Flaskについて
 [[Flaskについて]]
