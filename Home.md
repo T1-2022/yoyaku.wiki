@@ -102,7 +102,7 @@
 </details>
 
 <details>
-<summary>スプリント3</summary>
+<summary>スプリント4</summary>
 
 * [[スプリントプランニング4]]
 
