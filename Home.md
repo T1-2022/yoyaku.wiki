@@ -111,6 +111,8 @@
 * [[デイリースクラム week4 day1]]
 
 * [[デイリースクラム week4 day2]]
+
+* [[デイリースクラム week4 day3]]
 </details>
 
 ## Flaskについて
